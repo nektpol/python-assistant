@@ -1,0 +1,81 @@
+J.A.R.V.I.S. — Development curriculum
+I
+
+Computer Vision Fundamentals
+Current module
+
+1. Digital images and pixel representation
+2. Camera capture and video streams
+3. Color spaces
+4. Image transformations
+5. Image filtering and preprocessing
+6. Coordinate systems
+
+
+
+II
+
+Hand Tracking
+
+
+7. Detection versus tracking
+8. MediaPipe and hand landmarks
+9. Landmark coordinate systems
+10. Vector mathematics and joint angles
+11. Hand orientation and handedness
+12. Spatial calibration
+
+
+
+III
+
+Gesture Recognition
+
+
+13. Static gesture recognition
+14. Dynamic gesture recognition
+15. Distance normalization
+16. Signal smoothing and jitter reduction
+17. Gesture state machines
+18. Confidence, thresholds and hysteresis
+19. Two-handed gestures
+
+
+
+IV
+
+Application Architecture
+
+
+20. Real-time processing pipelines
+21. Events and command dispatching
+22. Interaction contexts
+23. Multithreading and synchronization
+24. Performance profiling
+
+
+
+V
+
+Windows Integration
+
+
+25. Windows API fundamentals
+26. Mouse and keyboard simulation
+27. Window management
+28. Application and process management
+29. System monitoring
+30. Multi-monitor calibration
+
+
+
+VI
+
+J.A.R.V.I.S. Interface
+
+31. PySide6 fundamentals
+32. Transparent desktop overlays
+33. Gesture-driven radial menus
+34. Visual feedback and animations
+35. Configurable interaction profiles
+36. Background execution and system tray
