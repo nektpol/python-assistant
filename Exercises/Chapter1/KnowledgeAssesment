@@ -1,0 +1,54 @@
+----- Question 1
+An RGB image has a resolution of 800 × 600. What is its NumPy array shape?
+
+(600, 800, 3)
+• NumPy orders image dimensions as (height, width, channels)—or (rows, columns, channels)—so an 800-pixel-wide by 600-pixel-tall RGB image has 600 rows, 800 columns, and 3 color channels.
+
+
+----- Question 2
+How many bytes does that image require if every channel is an unsigned 8-bit integer?
+
+1,440,000 bytes (approx. 1.37 MiB or 1.44 MB)
+• Calculation: 600 (height) * 800 (width) * 3 (channels) * 1 byte (8 bits) = 1,440,000 bytes.
+
+
+----- Question 3
+What color does the value (255, 255, 0) represent in BGR?
+
+Cyan
+• In BGR format, (255, 255, 0) means maximum Blue (255), maximum Green (255), and zero Red (0). Mixing pure blue and green light produces cyan.
+
+
+----- Question 4
+What are the maximum valid X and Y coordinates in a 1920 × 1080 image?
+Maximum X = 1919, Maximum Y = 1079
+• Because array indexing in Python/NumPy is 0-based, valid X coordinates (columns) span 0 to 1919, and valid Y coordinates (rows) span 0 to 1079.
+
+
+----- Question 5
+If we double both the width and height of an image, how does its memory consumption change?
+
+It quadruples.
+• Memory is proportional to total pixel area width * height : (2W) * (2H) = 4WH.
+
+
+----- Question 6
+Why might processing a 720p camera feed be preferable to processing a 4K feed for gesture recognition?
+
+Significantly lower latency and compute overhead without sacrificing accuracy.
+• 9× Fewer Pixels: 4K (3840 x 2160) contains 8,294,400 pixels, whereas 720p (1280 x 720) contains 921,600 pixels—meaning 4K requires processing 9 times more data per frame.
+• Real-Time Responsiveness: Gesture recognition relies on smooth, high-FPS tracking with minimal lag. Processing 720p reduces CPU/GPU workload, memory bandwidth, and power consumption.
+• Sufficient Spatial Detail: Hand landmarks and body poses are macro-level features; 720p provides more than enough resolution for computer vision models (like MediaPipe) to detect gestures reliably.
+
+
+----- Question 7
+What is the flattened byte index of the red channel of pixel (10, 5) in a tightly packed 100-pixel-wide, 8-bit BGR image?
+
+1532 (using standard image coordinates (x=10, y=5))
+• Formula: index = (y * width + x) * channels + channel_offset
+• Calculation:
+	• Row y = 5, Column x = 10, Width = 100
+	• Pixel offset: (5 * 100) + 10 = 510th pixel
+	• Byte start of pixel 510:510 * 3 bytes per pixel = 1530
+	• In BGR order, Blue is +0, Green is +1, and Red is +2 : 1530 + 2 = 1532
+

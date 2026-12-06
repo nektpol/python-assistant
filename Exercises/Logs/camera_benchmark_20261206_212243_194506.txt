@@ -1,0 +1,1720 @@
+Log file: C:\Jarvis\Exercises\Logs\camera_benchmark_20261206_212243_194506.txt
+Started: 2026-12-06T21:22:43
+
+======================================================================
+JARVIS - CAMERA BACKEND BENCHMARK
+======================================================================
+OpenCV version: 5.1.0
+Camera index: 0
+Warm-up frames: 10
+Benchmark duration: 5.0s
+
+======================================================================
+TEST A
+Backend: DSHOW
+FOURCC: DEFAULT
+======================================================================
+
+Opening camera...
+Backend: DSHOW
+Initialization time: 1.078s
+
+Initial camera settings:
+960x540 @ -1.00 FPS | FOURCC: UNKNOWN
+
+Keeping default FOURCC.
+
+----------------------------------------------------------------------
+REQUESTED: 1920x1080 @ 30 FPS
+
+Before configuration:
+960x540 @ -1.00 FPS | FOURCC: UNKNOWN
+
+Applying properties:
+  SET WIDTH       : 1920         -> True
+  SET HEIGHT      : 1080         -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+1920x1080 @ 30.00 FPS | FOURCC: YUY2
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1920, 1080)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.005s
+  Measured FPS             : 29.97
+  Average read time        : 33.352ms
+  Reported FOURCC before   : UNKNOWN
+  Reported FOURCC after    : YUY2
+  Reported FOURCC final    : YUY2
+
+----------------------------------------------------------------------
+REQUESTED: 1920x1080 @ 60 FPS
+
+Before configuration:
+1920x1080 @ 30.00 FPS | FOURCC: YUY2
+
+Applying properties:
+  SET WIDTH       : 1920         -> True
+  SET HEIGHT      : 1080         -> True
+  SET FPS         : 60           -> True
+
+After configuration:
+1920x1080 @ 60.00 FPS | FOURCC: YUY2
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1920, 1080)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 300
+  Measurement duration     : 5.008s
+  Measured FPS             : 59.90
+  Average read time        : 16.683ms
+  Reported FOURCC before   : YUY2
+  Reported FOURCC after    : YUY2
+  Reported FOURCC final    : YUY2
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 30 FPS
+
+Before configuration:
+1920x1080 @ 60.00 FPS | FOURCC: YUY2
+
+Applying properties:
+  SET WIDTH       : 640          -> True
+  SET HEIGHT      : 360          -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: UNKNOWN
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.008s
+  Measured FPS             : 29.95
+  Average read time        : 33.379ms
+  Reported FOURCC before   : YUY2
+  Reported FOURCC after    : UNKNOWN
+  Reported FOURCC final    : UNKNOWN
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: UNKNOWN
+
+Applying properties:
+  SET WIDTH       : 640          -> True
+  SET HEIGHT      : 360          -> True
+  SET FPS         : 60           -> True
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: UNKNOWN
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 300
+  Measurement duration     : 5.008s
+  Measured FPS             : 59.90
+  Average read time        : 16.685ms
+  Reported FOURCC before   : UNKNOWN
+  Reported FOURCC after    : UNKNOWN
+  Reported FOURCC final    : UNKNOWN
+
+----------------------------------------------------------------------
+REQUESTED: 1280x720 @ 30 FPS
+
+Before configuration:
+960x540 @ 60.00 FPS | FOURCC: UNKNOWN
+
+Applying properties:
+  SET WIDTH       : 1280         -> True
+  SET HEIGHT      : 720          -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+1280x720 @ 30.00 FPS | FOURCC: YUY2
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1280, 720)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 151
+  Measurement duration     : 5.024s
+  Measured FPS             : 30.06
+  Average read time        : 33.260ms
+  Reported FOURCC before   : UNKNOWN
+  Reported FOURCC after    : YUY2
+  Reported FOURCC final    : YUY2
+
+----------------------------------------------------------------------
+REQUESTED: 1280x720 @ 60 FPS
+
+Before configuration:
+1280x720 @ 30.00 FPS | FOURCC: YUY2
+
+Applying properties:
+  SET WIDTH       : 1280         -> True
+  SET HEIGHT      : 720          -> True
+  SET FPS         : 60           -> True
+
+After configuration:
+1280x720 @ 60.00 FPS | FOURCC: YUY2
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1280, 720)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 300
+  Measurement duration     : 5.008s
+  Measured FPS             : 59.90
+  Average read time        : 16.685ms
+  Reported FOURCC before   : YUY2
+  Reported FOURCC after    : YUY2
+  Reported FOURCC final    : YUY2
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 30 FPS
+
+Before configuration:
+1280x720 @ 60.00 FPS | FOURCC: YUY2
+
+Applying properties:
+  SET WIDTH       : 640          -> True
+  SET HEIGHT      : 360          -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: UNKNOWN
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.009s
+  Measured FPS             : 29.95
+  Average read time        : 33.381ms
+  Reported FOURCC before   : YUY2
+  Reported FOURCC after    : UNKNOWN
+  Reported FOURCC final    : UNKNOWN
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: UNKNOWN
+
+Applying properties:
+  SET WIDTH       : 640          -> True
+  SET HEIGHT      : 360          -> True
+  SET FPS         : 60           -> True
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: UNKNOWN
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 300
+  Measurement duration     : 5.008s
+  Measured FPS             : 59.90
+  Average read time        : 16.685ms
+  Reported FOURCC before   : UNKNOWN
+  Reported FOURCC after    : UNKNOWN
+  Reported FOURCC final    : UNKNOWN
+
+----------------------------------------------------------------------
+REQUESTED: 960x540 @ 30 FPS
+
+Before configuration:
+960x540 @ 60.00 FPS | FOURCC: UNKNOWN
+
+Applying properties:
+  SET WIDTH       : 960          -> True
+  SET HEIGHT      : 540          -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: YUY2
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.008s
+  Measured FPS             : 29.95
+  Average read time        : 33.377ms
+  Reported FOURCC before   : UNKNOWN
+  Reported FOURCC after    : YUY2
+  Reported FOURCC final    : YUY2
+
+----------------------------------------------------------------------
+REQUESTED: 960x540 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: YUY2
+
+Applying properties:
+  SET WIDTH       : 960          -> True
+  SET HEIGHT      : 540          -> True
+  SET FPS         : 60           -> True
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: YUY2
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 300
+  Measurement duration     : 5.008s
+  Measured FPS             : 59.90
+  Average read time        : 16.684ms
+  Reported FOURCC before   : YUY2
+  Reported FOURCC after    : YUY2
+  Reported FOURCC final    : YUY2
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 30 FPS
+
+Before configuration:
+960x540 @ 60.00 FPS | FOURCC: YUY2
+
+Applying properties:
+  SET WIDTH       : 640          -> True
+  SET HEIGHT      : 360          -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: UNKNOWN
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.008s
+  Measured FPS             : 29.95
+  Average read time        : 33.375ms
+  Reported FOURCC before   : YUY2
+  Reported FOURCC after    : UNKNOWN
+  Reported FOURCC final    : UNKNOWN
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: UNKNOWN
+
+Applying properties:
+  SET WIDTH       : 640          -> True
+  SET HEIGHT      : 360          -> True
+  SET FPS         : 60           -> True
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: UNKNOWN
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 300
+  Measurement duration     : 5.008s
+  Measured FPS             : 59.90
+  Average read time        : 16.685ms
+  Reported FOURCC before   : UNKNOWN
+  Reported FOURCC after    : UNKNOWN
+  Reported FOURCC final    : UNKNOWN
+
+Camera released in 0.5463s
+
+TEST A COMPLETED
+
+======================================================================
+TEST B
+Backend: DSHOW
+FOURCC: MJPG
+======================================================================
+
+Opening camera...
+Backend: DSHOW
+Initialization time: 0.873s
+
+Initial camera settings:
+960x540 @ -1.00 FPS | FOURCC: UNKNOWN
+
+Requesting FOURCC: MJPG
+  SET FOURCC      : 1196444237   -> True
+FOURCC accepted: True
+Reported FOURCC: MJPG
+
+----------------------------------------------------------------------
+REQUESTED: 1920x1080 @ 30 FPS
+
+Before configuration:
+960x540 @ -1.00 FPS | FOURCC: MJPG
+
+Applying properties:
+  SET WIDTH       : 1920         -> True
+  SET HEIGHT      : 1080         -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+1920x1080 @ 30.00 FPS | FOURCC: YUY2
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1920, 1080)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 149
+  Measurement duration     : 5.024s
+  Measured FPS             : 29.66
+  Average read time        : 33.707ms
+  Reported FOURCC before   : MJPG
+  Reported FOURCC after    : YUY2
+  Reported FOURCC final    : YUY2
+
+----------------------------------------------------------------------
+REQUESTED: 1920x1080 @ 60 FPS
+
+Before configuration:
+1920x1080 @ 30.00 FPS | FOURCC: YUY2
+
+Applying properties:
+  SET WIDTH       : 1920         -> True
+  SET HEIGHT      : 1080         -> True
+  SET FPS         : 60           -> True
+
+After configuration:
+1920x1080 @ 60.00 FPS | FOURCC: YUY2
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1920, 1080)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 301
+  Measurement duration     : 5.025s
+  Measured FPS             : 59.90
+  Average read time        : 16.683ms
+  Reported FOURCC before   : YUY2
+  Reported FOURCC after    : YUY2
+  Reported FOURCC final    : YUY2
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 30 FPS
+
+Before configuration:
+1920x1080 @ 60.00 FPS | FOURCC: YUY2
+
+Applying properties:
+  SET WIDTH       : 640          -> True
+  SET HEIGHT      : 360          -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: UNKNOWN
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.009s
+  Measured FPS             : 29.95
+  Average read time        : 33.384ms
+  Reported FOURCC before   : YUY2
+  Reported FOURCC after    : UNKNOWN
+  Reported FOURCC final    : UNKNOWN
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: UNKNOWN
+
+Applying properties:
+  SET WIDTH       : 640          -> True
+  SET HEIGHT      : 360          -> True
+  SET FPS         : 60           -> True
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: UNKNOWN
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 300
+  Measurement duration     : 5.008s
+  Measured FPS             : 59.91
+  Average read time        : 16.683ms
+  Reported FOURCC before   : UNKNOWN
+  Reported FOURCC after    : UNKNOWN
+  Reported FOURCC final    : UNKNOWN
+
+----------------------------------------------------------------------
+REQUESTED: 1280x720 @ 30 FPS
+
+Before configuration:
+960x540 @ 60.00 FPS | FOURCC: UNKNOWN
+
+Applying properties:
+  SET WIDTH       : 1280         -> True
+  SET HEIGHT      : 720          -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+1280x720 @ 30.00 FPS | FOURCC: YUY2
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1280, 720)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 151
+  Measurement duration     : 5.024s
+  Measured FPS             : 30.06
+  Average read time        : 33.258ms
+  Reported FOURCC before   : UNKNOWN
+  Reported FOURCC after    : YUY2
+  Reported FOURCC final    : YUY2
+
+----------------------------------------------------------------------
+REQUESTED: 1280x720 @ 60 FPS
+
+Before configuration:
+1280x720 @ 30.00 FPS | FOURCC: YUY2
+
+Applying properties:
+  SET WIDTH       : 1280         -> True
+  SET HEIGHT      : 720          -> True
+  SET FPS         : 60           -> True
+
+After configuration:
+1280x720 @ 60.00 FPS | FOURCC: YUY2
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1280, 720)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 300
+  Measurement duration     : 5.008s
+  Measured FPS             : 59.90
+  Average read time        : 16.684ms
+  Reported FOURCC before   : YUY2
+  Reported FOURCC after    : YUY2
+  Reported FOURCC final    : YUY2
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 30 FPS
+
+Before configuration:
+1280x720 @ 60.00 FPS | FOURCC: YUY2
+
+Applying properties:
+  SET WIDTH       : 640          -> True
+  SET HEIGHT      : 360          -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: UNKNOWN
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.007s
+  Measured FPS             : 29.96
+  Average read time        : 33.370ms
+  Reported FOURCC before   : YUY2
+  Reported FOURCC after    : UNKNOWN
+  Reported FOURCC final    : UNKNOWN
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: UNKNOWN
+
+Applying properties:
+  SET WIDTH       : 640          -> True
+  SET HEIGHT      : 360          -> True
+  SET FPS         : 60           -> True
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: UNKNOWN
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 300
+  Measurement duration     : 5.008s
+  Measured FPS             : 59.90
+  Average read time        : 16.685ms
+  Reported FOURCC before   : UNKNOWN
+  Reported FOURCC after    : UNKNOWN
+  Reported FOURCC final    : UNKNOWN
+
+----------------------------------------------------------------------
+REQUESTED: 960x540 @ 30 FPS
+
+Before configuration:
+960x540 @ 60.00 FPS | FOURCC: UNKNOWN
+
+Applying properties:
+  SET WIDTH       : 960          -> True
+  SET HEIGHT      : 540          -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: YUY2
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.008s
+  Measured FPS             : 29.95
+  Average read time        : 33.376ms
+  Reported FOURCC before   : UNKNOWN
+  Reported FOURCC after    : YUY2
+  Reported FOURCC final    : YUY2
+
+----------------------------------------------------------------------
+REQUESTED: 960x540 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: YUY2
+
+Applying properties:
+  SET WIDTH       : 960          -> True
+  SET HEIGHT      : 540          -> True
+  SET FPS         : 60           -> True
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: YUY2
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 300
+  Measurement duration     : 5.008s
+  Measured FPS             : 59.91
+  Average read time        : 16.684ms
+  Reported FOURCC before   : YUY2
+  Reported FOURCC after    : YUY2
+  Reported FOURCC final    : YUY2
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 30 FPS
+
+Before configuration:
+960x540 @ 60.00 FPS | FOURCC: YUY2
+
+Applying properties:
+  SET WIDTH       : 640          -> True
+  SET HEIGHT      : 360          -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: UNKNOWN
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.008s
+  Measured FPS             : 29.95
+  Average read time        : 33.378ms
+  Reported FOURCC before   : YUY2
+  Reported FOURCC after    : UNKNOWN
+  Reported FOURCC final    : UNKNOWN
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: UNKNOWN
+
+Applying properties:
+  SET WIDTH       : 640          -> True
+  SET HEIGHT      : 360          -> True
+  SET FPS         : 60           -> True
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: UNKNOWN
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 300
+  Measurement duration     : 5.008s
+  Measured FPS             : 59.90
+  Average read time        : 16.684ms
+  Reported FOURCC before   : UNKNOWN
+  Reported FOURCC after    : UNKNOWN
+  Reported FOURCC final    : UNKNOWN
+
+Camera released in 0.5356s
+
+TEST B COMPLETED
+
+======================================================================
+TEST C
+Backend: MSMF
+FOURCC: DEFAULT
+======================================================================
+
+Opening camera...
+Backend: MSMF
+Initialization time: 1.458s
+
+Initial camera settings:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Keeping default FOURCC.
+
+----------------------------------------------------------------------
+REQUESTED: 1920x1080 @ 30 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+  SET WIDTH       : 1920         -> True
+  SET HEIGHT      : 1080         -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+1920x1080 @ 30.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1920, 1080)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.006s
+  Measured FPS             : 29.96
+  Average read time        : 33.361ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 1920x1080 @ 60 FPS
+
+Before configuration:
+1920x1080 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@246.772] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@246.772] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 1920         -> False
+[ WARN:0@246.772] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@246.772] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 1080         -> False
+[ WARN:0@246.773] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@246.773] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 60           -> False
+
+After configuration:
+1920x1080 @ 60.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1920, 1080)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 151
+  Measurement duration     : 5.021s
+  Measured FPS             : 30.07
+  Average read time        : 33.239ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 30 FPS
+
+Before configuration:
+1920x1080 @ 60.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@252.132] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@252.132] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 640          -> False
+[ WARN:0@252.132] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@252.132] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 360          -> False
+[ WARN:0@252.132] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@252.132] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 30           -> False
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.018s
+  Measured FPS             : 29.89
+  Average read time        : 33.443ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@257.485] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@257.485] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 640          -> False
+[ WARN:0@257.486] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@257.486] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 360          -> False
+[ WARN:0@257.486] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@257.486] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 60           -> False
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.010s
+  Measured FPS             : 29.94
+  Average read time        : 33.389ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 1280x720 @ 30 FPS
+
+Before configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@262.805] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@262.805] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 1280         -> False
+[ WARN:0@262.805] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@262.805] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 720          -> False
+[ WARN:0@262.805] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@262.805] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 30           -> False
+
+After configuration:
+1280x720 @ 30.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1280, 720)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 152
+  Measurement duration     : 5.027s
+  Measured FPS             : 30.24
+  Average read time        : 33.060ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 1280x720 @ 60 FPS
+
+Before configuration:
+1280x720 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@268.179] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@268.179] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 1280         -> False
+[ WARN:0@268.179] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@268.179] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 720          -> False
+[ WARN:0@268.179] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@268.179] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 60           -> False
+
+After configuration:
+1280x720 @ 60.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1280, 720)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.009s
+  Measured FPS             : 29.95
+  Average read time        : 33.377ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 30 FPS
+
+Before configuration:
+1280x720 @ 60.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@273.523] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@273.523] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 640          -> False
+[ WARN:0@273.523] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@273.523] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 360          -> False
+[ WARN:0@273.523] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@273.523] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 30           -> False
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 152
+  Measurement duration     : 5.029s
+  Measured FPS             : 30.22
+  Average read time        : 33.075ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@278.917] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@278.917] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 640          -> False
+[ WARN:0@278.917] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@278.917] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 360          -> False
+[ WARN:0@278.917] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@278.917] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 60           -> False
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 151
+  Measurement duration     : 5.031s
+  Measured FPS             : 30.01
+  Average read time        : 33.307ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 960x540 @ 30 FPS
+
+Before configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@284.291] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@284.291] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 960          -> False
+[ WARN:0@284.291] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@284.291] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 540          -> False
+[ WARN:0@284.291] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@284.291] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 30           -> False
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 151
+  Measurement duration     : 5.025s
+  Measured FPS             : 30.05
+  Average read time        : 33.269ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 960x540 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@289.652] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@289.652] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 960          -> False
+[ WARN:0@289.652] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@289.652] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 540          -> False
+[ WARN:0@289.652] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@289.652] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 60           -> False
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.005s
+  Measured FPS             : 29.97
+  Average read time        : 33.356ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 30 FPS
+
+Before configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@294.995] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@294.995] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 640          -> False
+[ WARN:0@294.995] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@294.995] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 360          -> False
+[ WARN:0@294.995] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@294.995] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 30           -> False
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 151
+  Measurement duration     : 5.023s
+  Measured FPS             : 30.06
+  Average read time        : 33.252ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@300.354] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@300.354] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 640          -> False
+[ WARN:0@300.354] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@300.354] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 360          -> False
+[ WARN:0@300.354] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@300.354] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 60           -> False
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.007s
+  Measured FPS             : 29.96
+  Average read time        : 33.373ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+Camera released in 0.8962s
+
+TEST C COMPLETED
+
+======================================================================
+TEST D
+Backend: MSMF
+FOURCC: MJPG
+======================================================================
+
+Opening camera...
+Backend: MSMF
+Initialization time: 1.316s
+
+Initial camera settings:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Requesting FOURCC: MJPG
+  SET FOURCC      : 1196444237   -> False
+FOURCC accepted: False
+Reported FOURCC: 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 1920x1080 @ 30 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+  SET WIDTH       : 1920         -> True
+  SET HEIGHT      : 1080         -> True
+  SET FPS         : 30           -> True
+
+After configuration:
+1920x1080 @ 30.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : True
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1920, 1080)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 151
+  Measurement duration     : 5.008s
+  Measured FPS             : 30.15
+  Average read time        : 33.154ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 1920x1080 @ 60 FPS
+
+Before configuration:
+1920x1080 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@317.300] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@317.300] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 1920         -> False
+[ WARN:0@317.300] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@317.300] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 1080         -> False
+[ WARN:0@317.300] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@317.300] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 60           -> False
+
+After configuration:
+1920x1080 @ 60.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1920, 1080)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 151
+  Measurement duration     : 5.027s
+  Measured FPS             : 30.04
+  Average read time        : 33.276ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 30 FPS
+
+Before configuration:
+1920x1080 @ 60.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@322.661] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@322.661] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 640          -> False
+[ WARN:0@322.661] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@322.661] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 360          -> False
+[ WARN:0@322.661] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@322.661] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 30           -> False
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.009s
+  Measured FPS             : 29.95
+  Average read time        : 33.383ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@328.001] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@328.001] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 640          -> False
+[ WARN:0@328.001] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@328.001] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 360          -> False
+[ WARN:0@328.001] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@328.001] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 60           -> False
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 149
+  Measurement duration     : 5.008s
+  Measured FPS             : 29.75
+  Average read time        : 33.600ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 1280x720 @ 30 FPS
+
+Before configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@333.314] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@333.314] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 1280         -> False
+[ WARN:0@333.315] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@333.315] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 720          -> False
+[ WARN:0@333.315] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@333.315] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 30           -> False
+
+After configuration:
+1280x720 @ 30.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1280, 720)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 151
+  Measurement duration     : 5.007s
+  Measured FPS             : 30.16
+  Average read time        : 33.148ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 1280x720 @ 60 FPS
+
+Before configuration:
+1280x720 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@338.641] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@338.641] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 1280         -> False
+[ WARN:0@338.641] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@338.641] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 720          -> False
+[ WARN:0@338.641] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@338.641] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 60           -> False
+
+After configuration:
+1280x720 @ 60.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(1280, 720)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.023s
+  Measured FPS             : 29.86
+  Average read time        : 33.474ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 30 FPS
+
+Before configuration:
+1280x720 @ 60.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@343.999] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@343.999] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 640          -> False
+[ WARN:0@344.000] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@344.000] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 360          -> False
+[ WARN:0@344.000] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@344.000] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 30           -> False
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.016s
+  Measured FPS             : 29.90
+  Average read time        : 33.433ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@349.321] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@349.322] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 640          -> False
+[ WARN:0@349.322] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@349.322] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 360          -> False
+[ WARN:0@349.322] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@349.322] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 60           -> False
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 151
+  Measurement duration     : 5.003s
+  Measured FPS             : 30.18
+  Average read time        : 33.121ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 960x540 @ 30 FPS
+
+Before configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@354.673] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@354.673] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 960          -> False
+[ WARN:0@354.673] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@354.673] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 540          -> False
+[ WARN:0@354.673] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@354.673] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 30           -> False
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.011s
+  Measured FPS             : 29.93
+  Average read time        : 33.396ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 960x540 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@360.019] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@360.019] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 960          -> False
+[ WARN:0@360.019] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@360.019] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 540          -> False
+[ WARN:0@360.019] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@360.019] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 60           -> False
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: True
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : True
+  Actual matches reported  : True
+  Frames captured          : 151
+  Measurement duration     : 5.024s
+  Measured FPS             : 30.05
+  Average read time        : 33.264ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 30 FPS
+
+Before configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@365.377] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@365.377] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 640          -> False
+[ WARN:0@365.377] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@365.377] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 360          -> False
+[ WARN:0@365.377] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@365.377] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 30           -> False
+
+After configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 150
+  Measurement duration     : 5.008s
+  Measured FPS             : 29.95
+  Average read time        : 33.375ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+----------------------------------------------------------------------
+REQUESTED: 640x360 @ 60 FPS
+
+Before configuration:
+960x540 @ 30.00 FPS | FOURCC: 0x00000016
+
+Applying properties:
+[ WARN:0@370.720] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@370.720] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET WIDTH       : 640          -> False
+[ WARN:0@370.721] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@370.721] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET HEIGHT      : 360          -> False
+[ WARN:0@370.721] global cap_msmf.cpp:968 initStream Failed to select stream 0
+[ WARN:0@370.721] global cap_msmf.cpp:968 initStream Failed to select stream 0
+  SET FPS         : 60           -> False
+
+After configuration:
+960x540 @ 60.00 FPS | FOURCC: 0x00000016
+
+Measuring capture for 5.0 seconds...
+
+RESULTS:
+  All properties accepted : False
+  Reported resolution match: False
+  Reported FPS match       : True
+  Actual frame sizes       : [(960, 540)]
+  Actual matches requested : False
+  Actual matches reported  : True
+  Frames captured          : 151
+  Measurement duration     : 5.041s
+  Measured FPS             : 29.95
+  Average read time        : 33.373ms
+  Reported FOURCC before   : 0x00000016
+  Reported FOURCC after    : 0x00000016
+  Reported FOURCC final    : 0x00000016
+
+Camera released in 0.6372s
+
+TEST D COMPLETED
+
+======================================================================
+ALL BENCHMARK GROUPS FINISHED
+======================================================================
+
+Finished: 2026-12-06T21:29:00
+Worker exit code: 0
+Log saved to: C:\Jarvis\Exercises\Logs\camera_benchmark_20261206_212243_194506.txt
