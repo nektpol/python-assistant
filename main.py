@@ -1,23 +1,30 @@
 import cv2
-
-camera = cv2.VideoCapture(0)
-
-if not camera.isOpened():
-    raise RuntimeError("Could not open camera")
+from jarvis.camera import CameraCapture
 
 try:
-    while True:
-        success, frame = camera.read()
+    with CameraCapture(0) as capture:
+        print("Camera opened:", capture.isOpened())
 
-        if not success:
-            break
+        success, frame = capture.read()
+        if success:
+            print(f"Shape: {frame.shape}")
+            print(f"Type: {frame.dtype}")
+            print(f"Size: {frame.nbytes}")
 
-        frame = cv2.flip(frame, 1)
+        while True:
+            success, frame = capture.read() 
 
-        cv2.imshow("Camera Feed", frame)
+            if not success:
+                break
 
-        if cv2.waitKey(1) & 0xFF == ord("q"):
-            break
+            if cv2.waitKey(1) & 0xFF == ord("q"):
+                break
+            
+            frame = cv2.flip(frame, 1)
+            cv2.imshow("Camera Feed", frame)
+
+except (RuntimeError, ValueError) as error:
+    print(f"Caught exception outside block: {error}")
+                
 finally:
-    camera.release()
     cv2.destroyAllWindows()
